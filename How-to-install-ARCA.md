@@ -56,7 +56,7 @@ is able to find them. In this case open the makefile, and comment the line which
 the next line. Also if you are using some other Fortran compiler than gfortran, you need to define this 
 in the beginning of the makefile (F90 = gfortran).
 
-How to use ARCA box?
+### How to use ARCA box?
 
 [Learn more of using ARCA from this video.](https://wiki.helsinki.fi/xwiki/bin/view/arca/ARCA%20online%20manual/Quick%20start%20of%20ARCA/)
 
