@@ -31,7 +31,8 @@ The necessary Python modules are:
 * netCDF4 (optional, but highly recommended)
 * matplotlib (also optional, but recommended)
 
-The setup.py script tries to install these using command [python3] -m pip install \--user [module], where [python3] is the call for>
+The setup.py script tries to install these using command [python3] -m pip install \--user [module], where [python3] 
+is the call for the user's Python 3.
 
 
 NOTE: since (at least Linux) Python 3.12=> it seems that just calling pip to install packages user or systemwide is not anymore 
@@ -39,7 +40,7 @@ accepted. You have to either have virtualenv/venv in use, or add --break-package
 which is not advisable. Third option, if you want to have the python modules installed system-wide in the proper way, 
  is to use system package manager to install the python pachages, e.g. 'sudo apt install python-numpy' etc.. Your mileage may 
 vary, but matplotib, numpy, scipy are good to have and extensively used in scientific python so why not have them systemwide 
-(ok, there are reasons, but then you know your situation better)? In short, it is safe to use apt python-<package name> to 
+(ok, there are reasons, but then you know your situation better)? In short, it is safe to use apt python-\<package name\> to 
 install all the necessary packages here. Or, use virtualenv/venv. 
 
 
