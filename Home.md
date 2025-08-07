@@ -2,4 +2,6 @@ This is the online user manual for the Atmospherically Relevant Chemistry and Ae
 
 ![logo](https://wiki.helsinki.fi/xwiki/bin/download/arca/ARCA%20online%20manual/WebHome/ArcaLogoHR.png?width=499&height=187&rev=1.2)
 
-The current manual is at [Helsinki University XWiki](https://wiki.helsinki.fi/xwiki/bin/view/arca/ARCA%20online%20manual/), but will be migrated here as it is updated. 
+![logo](images/ArcaLogoHR.png)
+
+The current manual is at [Helsinki University XWiki](https://wiki.helsinki.fi/xwiki/bin/view/arca/ARCA%20online%20manual/), but will be migrated here as it is updated.
