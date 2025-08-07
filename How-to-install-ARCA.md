@@ -1,6 +1,6 @@
 You will need C and Fortran compilers (gcc, gfortran, iFortran and/or similar) to compile the model. 
 Model relies on NetCDF4 to save files, so you'll need that too. The user interface is written in 
-Python 3 (originally tested on 3.8, but seems to work ok upt to on 3.13).
+Python 3 (originally tested on 3.8, but seems to work ok up to on 3.13).
 
 ## Install Fortran and Python
 
@@ -40,7 +40,7 @@ accepted. You have to either have virtualenv/venv in use, or add --break-package
 which is not advisable. Third option, if you want to have the python modules installed system-wide in the proper way, 
  is to use system package manager to install the python pachages, e.g. 'sudo apt install python-numpy' etc.. Your mileage may 
 vary, but matplotib, numpy, scipy are good to have and extensively used in scientific python so why not have them systemwide 
-(ok, there are reasons, but then you know your situation better)? In short, it is safe to use apt python-\<package name\> to 
+(ok, there are reasons, but then you know your situation better)? In short, it is quite ok to use apt python-\<package name\> to 
 install all the necessary packages here. Or, use virtualenv/venv. 
 
 
