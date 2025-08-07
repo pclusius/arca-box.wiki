@@ -48,7 +48,7 @@ From here on the procedure of installation and using the model should be similar
 
 ## For all systems, after Fortran and Python 3 is available
 
-After Python 3 is available, there is a script to set up the model. In terminal (cugwin or native), go to directory install/
+After Python 3 is available, there is a script to set up the model. In terminal (cygwin or native), go to directory install/
 and run setup.py (for example, if you call Python 3 with python3, the command is "python3 setup.py"). The setup will ask you
 to install the necessary Python Modules, if they are not available. If you want to use some other installation procedure for them,
 or you know already that you have the necessary modules, just answer "n" for the prompt.
