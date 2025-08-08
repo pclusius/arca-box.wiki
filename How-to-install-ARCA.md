@@ -86,7 +86,7 @@ Next you will be asked if the Fortran model should be compiled. If this is succe
 
 ### UManSysProp
 
-You can clone the UManSysProp repository [https://github.com/loftytopping/UManSysProp_public](https://github.com/loftytopping/UManSysProp_public) in your chosen location - it does not need to be in the ARCA directory. The [Create saturation vapour pressure file tool](Define-which-gases-contribute-to-SOA-formation.md) needs to know the location of the installation, and is defined in the tool manually upon first use.
+You can clone the UManSysProp repository [https://github.com/loftytopping/UManSysProp_public](https://github.com/loftytopping/UManSysProp_public) in your chosen location - it does not need to be in the ARCA directory. The [Create saturation vapour pressure file tool](https://github.com/pclusius/arca-box/wiki/Define-which-gases-contribute-to-SOA-formation.md) needs to know the location of the installation, and is defined in the tool manually upon first use.
 
 ## How to use ARCA box?
 
