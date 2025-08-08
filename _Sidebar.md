@@ -15,3 +15,5 @@
 > * [Utilize multiple cores](Parallel-processing)
 > * [Study the systems sensitivity to some variable(s)?](Study-the-systems-sensitivity-to-some-variable(s))
 > * [Switch chemistry scheme](Switch-chemistry-scheme)
+
+* [Troubleshooting](Troubleshooting)
