@@ -34,28 +34,33 @@ The purpose of ARCAs Create chemistry scheme tool is to create the definition fi
 ### Output directory
 
 This is the path to the directory where the output of this script are stored. It doesn't really matter where they are initially stored, but keep in mind that to add the final scheme to ARCA, the files need to be in their own directory inside src/chemistry.
-Main source file
+
+### Main source file
 
 This is the file you got from MCM (by default "mcm_subset.kpp" or similar)
-Include PRAM_v21
+
+### Include PRAM_v21
 
 This option includes the [Peroxy Autoxidation Mechanism (PRAM)](https://doi.org/10.1038/s41467-019-12338-8) to the chemistry. PRAM simulates the formation of Highly Oxygenated Molecules (HOM) from monoterpenes (C10H16). The effect of this option is same as including the PRAM file in the "Other included files".
-Other included files
+
+### Other included files
 
 This option lets you add other mechanisms, if they conform to the same format than is used by the mcm file. You can add as many files you need.
-Create KPP settings
+
+### Create KPP settings
 
 Pressing this will start the tool. It will combine the input files, remove any reactions that are exact duplicates and issue warning if there are files missing or similar reactions with different rates. It will also add some necessary ingredients which do not come from mcm, such as complex reaction rates, and apply other small tweaks to accomodate ARCAs needs. The main product of the script is the "second.def" file (the name of the file goes long way back to history, and legend says that there once was a file called "first.def").
+
 Possible problems
 
-    The script might find duplicate equations that have the same reactants and products but differing rates. Since it cannot know which one is correct, it will include both. You should remove one of them from the output "second.def". You should always read the "second.log" to make sure that there are no other issues.
-    when running KPP, you might get other warnings. you can solve them in the second.def file, but it might be good to think if they should already be fixed earlier in the process chain.
+* The script might find duplicate equations that have the same reactants and products but differing rates. Since it cannot know which one is correct, it will include both. You should remove one of them from the output "second.def". You should always read the "second.log" to make sure that there are no other issues.
+* when running KPP, you might get other warnings. you can solve them in the second.def file, but it might be good to think if they should already be fixed earlier in the process chain.
 
-Applying KPP
+### Applying KPP
 
 If you have KPP installed and properly configured (KPP.zip has all the necessary instructions for this), you should be able to run KPP from the directory you saved the files from the previous step. Then you just type the command:
 
-kpp second.kpp
+> kpp second.kpp3
 
 If KPP runs succesfully, then this step is done. If not, read the error messages. For example, there might undefined variables, make sure they are defined in the second.def file.
 Switching to the new chemistry scheme
