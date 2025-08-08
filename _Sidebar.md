@@ -11,3 +11,4 @@
 > * [Define the list of condensable vapors](https://github.com/pclusius/arca-box/wiki/Define-which-gases-contribute-to-SOA-formation)
 > * [Utilize multiple cores](Parallel-processing)
 > * [Study the systems sensitivity to some variable(s)?](Study-the-systems-sensitivity-to-some-variable(s))
+> * [Switch chemistry scheme](Switch-chemistry-scheme)
