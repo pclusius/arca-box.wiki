@@ -4,7 +4,7 @@
 > * [Windows](https://github.com/pclusius/arca-box/wiki/How-to-install-ARCA#how-to-install-on-windows-10)
 > * [MacOS](https://github.com/pclusius/arca-box/wiki/How-to-install-ARCA#MacOS)
 > * [All systems](https://github.com/pclusius/arca-box/wiki/How-to-install-ARCA#for-all-systems-after-fortran-and-python-3-is-available)
-> * [Quick start video tutorial](https://github.com/pclusius/arca-box/wiki/How-to-install-ARCA#how-to-use-arca-box)
+* [Quick start video tutorial](https://github.com/pclusius/arca-box/wiki/How-to-install-ARCA#how-to-use-arca-box)
 * How to...?
 > * [Create a simulation case](https://github.com/pclusius/arca-box/wiki/Create-a-simulation-case)
 > * [Create batch of simulations](https://github.com/pclusius/arca-box/wiki/Create-batch-of-simulations)
