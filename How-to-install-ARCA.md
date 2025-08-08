@@ -76,23 +76,23 @@ install all the necessary packages here. Or, use virtualenv/venv.
 
 
 
-Some helper tools in the GUI have other dependencies which currently come with Python but might not be in the future,
-let us know if something is missing.
+Some helper tools in the GUI have other dependencies which currently come with Python but might not be in the future, let us know if something is missing.
 
-Next you will be asked if the Fortran model should be compiled. If this is succesful (if not, see below), a script file is
-written in the root folder, and the GUI can be started from there by calling "sh run_arca.sh"
+Next you will be asked if the Fortran model should be compiled. If this is succesful (if not, see below), a script file is written in the root folder, and the GUI can be started from there by calling "sh run_arca.sh"
 
-* If the compiling failed, it might because the netCDF4 libs were not properly configured in the makefile.
-These would vary from one system to another, and therefore we cannot guarantee that the makefile currently
-is able to find them. In this case open the makefile, and comment the line which starts "NETLIBS" and uncomment
-the next line. Also if you are using some other Fortran compiler than gfortran, you need to define this
-in the beginning of the makefile (F90 = gfortran).
+* If the compiling failed, it might because the netCDF4 libs were not properly configured in the makefile. These would vary from one system to another, and therefore we cannot guarantee that the makefile currently is able to find them. In this case open the makefile, and comment the line which starts "NETLIBS" and uncomment the next line. Also if you are using some other Fortran compiler than gfortran, you need to define this in the beginning of the makefile (F90 = gfortran).
 
-### How to use ARCA box?
+## Other usefull (but optional) software
+
+### UManSysProp
+
+You can clone the UManSysProp repository [https://github.com/loftytopping/UManSysProp_public](https://github.com/loftytopping/UManSysProp_public) in your chosen location - it does not need to be in the ARCA directory. The [Create saturation vapour pressure file tool](Define-which-gases-contribute-to-SOA-formation.md) needs to know the location of the installation, and is defined in the tool manually upon first use.
+
+## How to use ARCA box?
 
 [Learn more of using ARCA from this video.](https://wiki.helsinki.fi/xwiki/bin/view/arca/ARCA%20online%20manual/Quick%20start%20of%20ARCA/)
 
-Note that the program is constantly developed and the look and functionality may differ from this video.
+Note that the program is constantly developed and the look and functionality minstallationay differ from this video.
 
 
 ### Installation troubleshooting
