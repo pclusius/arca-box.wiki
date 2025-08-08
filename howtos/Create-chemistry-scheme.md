@@ -2,7 +2,7 @@
 
 ### KPP
 
-You will need the [Kinetic PreProcessor (KPP)](https://kpp.readthedocs.io/en/stable/) installed on your computer to be able to create the final chemistry source code. ARCA currenty supports KPP from version 3 up. However, you can use ARCAs Create chemistry scheme tool even without KPP, you will get the definition file for KPP, but you will not be able to take the final step of putting the new scheme to use in ARCA.
+You will need the [Kinetic PreProcessor (KPP)](https://kpp.readthedocs.io/en/stable/) to be able to create the final chemistry source code. ARCA currenty works with code produced with KPP 3.xx. However, you can use ARCAs Create chemistry scheme tool even without KPP, you will get the definition file for KPP, but you will not be able to take the final step of putting the new scheme to use in ARCA.
 
 ### Reactions and reaction rates
 
