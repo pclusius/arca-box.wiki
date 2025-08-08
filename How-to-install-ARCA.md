@@ -46,7 +46,7 @@ From here on the procedure of installation and using the model should be similar
 
 
 
-## For all systems, after Fortran and Python 3 is available
+## For all systems, after Fortran NetCDF4 and Python 3 is available
 
 After Python 3 is available, there is a script to set up the model. In terminal (cygwin or native), go to directory install/
 and run setup.py (for example, if you call Python 3 with python3, the command is "python3 setup.py"). The setup will ask you
