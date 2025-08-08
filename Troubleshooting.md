@@ -1,6 +1,6 @@
 Here we will collect information of possible problems and how they have been solved
 
-![troubleshooting](tenor.gif)
+![troubleshooting](images/tenor.gif)
 
 #### Problems installing the Python modules
 
