@@ -1,5 +1,3 @@
-# Create batch of simulations
-
 Many times you may want to repeat the simulation for different input data but same model setup, like if modelling consecutive days in a month. These cases would always have the same input variables, similar options for the model modules, aerosol structure and so on. The create batch tool is designed for this occasion. After you are happy with all the simulation settings, and have checked that the simulation starts and runs (in the Run ARCA→Monitor tab) without problems for one case, you can multiply the simulation setup. The Create batch tool will create the output directories and the individual INITFILEs for all of the experiments, where the date and paths are changes to the appropriate ones.
 
 ### Using wildcards

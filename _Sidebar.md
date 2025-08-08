@@ -5,3 +5,4 @@
 > * [MacOS](https://github.com/pclusius/arca-box/wiki/How-to-install-ARCA#MacOS)
 * How to...?
 > * [Create a simulation case](https://github.com/pclusius/arca-box/wiki/Create-a-simulation-case)
+> * [Create batch of simulations](https://github.com/pclusius/arca-box/wiki/Create-batch-of-simulations)

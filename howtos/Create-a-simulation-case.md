@@ -1,4 +1,4 @@
-## Create a simulation case
+
 This tutorial will guide you through the most important steps of creating a basic simulation case. You can also watch the same tutorial from this video.
 
 After installing ARCA the GUI will first load the default options. When starting for the first time, the defaults do not exist and the hard coded settings are used. You can define the default settings the GUI should load every time it starts, by simply saving the current settings as defaults from the toolbar: File → Save as defaults.
@@ -53,7 +53,7 @@ This option will calculate a nice interval for the Save every which will produce
 
 **Model timestep**
 
-10 seconds is okay for this purpose, but there is no one correct time step. Depending on the dynamics of the system, this could be anything between 0.001 to 60 seconds. 
+10 seconds is okay for this purpose, but there is no one correct time step. Depending on the dynamics of the system, this could be anything between 0.001 to 60 seconds.
 
 **Modules in use**
 
