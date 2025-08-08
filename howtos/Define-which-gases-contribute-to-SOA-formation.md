@@ -1,6 +1,6 @@
-In ARCA the gases, or vapours as they are called in this context, condense and evaporate on particles according to the so called Köhler equation. There the key property governing some compounds tendency to go to particle phase is the **saturation vapour pressure** P_{sat}. We calculate Psat using the [Multiphase system online property prediction](http://umansysprop.seaes.manchester.ac.uk/). These temperature dependent values for each condensing vapour are saved as fitting parameters into the "vapour file", and from there the numerical model loads the list of vapours, their molar mass and the two parameters that are used in the Antoine equation: log10(Psat) = A - B/T  where T is the gas temperature.
+In ARCA the gases, or vapours as they are called in this context, condense and evaporate on particles according to the so called Köhler equation. There the key property governing some compounds tendency to go to particle phase is the **saturation vapour pressure** P<sub>sat</sub>. We calculate Psat using the [Multiphase system online property prediction](http://umansysprop.seaes.manchester.ac.uk/). These temperature dependent values for each condensing vapour are saved as fitting parameters into the "vapour file", and from there the numerical model loads the list of vapours, their molar mass and the two parameters that are used in the Antoine equation: log10(Psat) = A - B/T  where T is the gas temperature.
 
-The Create vapour and elemental composition tool does all this for you.
+The *Create vapour and elemental composition* tool does all this for you.
 
 ![Scheme of create vapors](images/CreateVaps.png)
 
