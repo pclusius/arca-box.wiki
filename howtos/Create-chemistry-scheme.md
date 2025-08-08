@@ -9,15 +9,15 @@ Acquiring the reactions and reaction rates is your next job, and the backbone of
 
 Below we explain what you need from MCM to get the necessary file.
 
-    Browse the mechanism, pick the precursor compounds you are going to feed in the model. Make sure they are also added to the Mark List, shown here with 1b. Also note that the contents of the mark list in this figure is just an example, yours will be different.
-    When your compounds are in the Mark List, click Extract and you will land on the page in the figure below.
-    Choose option "KPP, experimental KPP format"
-    Don't forget to include both these options.
-    Exctract
-    You will get the file which is needed by the Create chemistry scheme tool.
-    Hold on to this file
+1. Browse the mechanism, pick the precursor compounds you are going to feed in the model.
+2. When your compounds are in the basket, click Export and you will land on the page in the figure below.
+3. Choose option "KPP"
+4. Make sure "Include inorganic reactions and "Include generic rate coefficients" are checked.
+5. Extract
+6. You will get the file which is needed by the Create chemistry scheme tool.
+7. Hold on to this file
 
-For possible future use, also save the molecular weights and SMILES codes, by selecting the button shown in green ellipse!
+For future use, also save the molecular weights and SMILES codes, by selecting Species List (Tab-Separated Values) and downloading also this file.
 
 ![mcm.png](images/mcm_new.png)
 
