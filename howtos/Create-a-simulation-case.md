@@ -13,7 +13,7 @@ Next we choose a Group name (see Group name), which is sort of the overall name 
 
 Then we pick a Run name. This will identify different simulations, and the output of each Run will be under \<Group name\>_\<Date or Index\>/\<Run>.  If this sounds confusing, you can always check the current output path from the bottom of the GUI (here we also see that we have not yet saved any INITFILE):
 
-![Statusbar](../images/Statusbar.png)
+![Statusbar](images/Statusbar.png)
 
 
 It also doesn't hurt to write a description of the run, it is then easy to see why this run had the options in the first place.
@@ -27,7 +27,7 @@ Next, I will define some input files. Input from files is not strictly necessary
 
 For this exercise, you can define the three files that are found in the ModelLib/Examples directory, which are measurements from Hyytiälä's SMEAR II station:
 
-![Paths and files](PF.png)
+![Paths and files](images/PF.png)
 
 For demonstration, the BG particles shows how the wildcards work. Since the Date is still 2000-01-01 (as in the first figure), it means that the filename will be wrong, as shown by the tooltip, which shows the parsed path. Changing the Date to 2018-04-11 will point to the correct file.
 
