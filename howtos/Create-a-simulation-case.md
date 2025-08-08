@@ -3,7 +3,7 @@ This tutorial will guide you through the most important steps of creating a basi
 
 After installing ARCA the GUI will first load the default options. When starting for the first time, the defaults do not exist and the hard coded settings are used. You can define the default settings the GUI should load every time it starts, by simply saving the current settings as defaults from the toolbar: File → Save as defaults.
 
-![Statusbar](../images/GenOpt.png)
+![Statusbar](images/GenOpt.png)
 
 ### Defining the Simulation identifiers
 
