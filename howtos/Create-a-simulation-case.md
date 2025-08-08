@@ -46,12 +46,14 @@ Give the runtime as hours or seconds. Let's start with 20 hours.
 * "Saves" are the file saving events, so this is analogous to "Print every".
 
 Here we set print to 600 seconds and save to 300 seconds.
+
 **X Samples**
 
 This option will calculate a nice interval for the Save every which will produce X saved points between the first and the last time. To get a number that coincides with the timestep, the exact amount of saves could still vary by a some amount.
+
 **Model timestep**
 
-We leave this to 10 seconds.
+10 seconds is okay for this purpose, but there is no one correct time step. Depending on the dynamics of the system, this could be anything between 0.001 to 60 seconds. 
 
 **Modules in use**
 
