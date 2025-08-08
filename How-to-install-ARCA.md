@@ -82,11 +82,19 @@ Next you will be asked if the Fortran model should be compiled. If this is succe
 
 * If the compiling failed, it might because the netCDF4 libs were not properly configured in the makefile. These would vary from one system to another, and therefore we cannot guarantee that the makefile currently is able to find them. In this case open the makefile, and comment the line which starts "NETLIBS" and uncomment the next line. Also if you are using some other Fortran compiler than gfortran, you need to define this in the beginning of the makefile (F90 = gfortran).
 
-## Other usefull (but optional) software
+## Usefull (but optional) software
+
+### Kinetic PreProcessor (KPP)
+
+You will need the [Kinetic PreProcessor (KPP)](https://kpp.readthedocs.io/en/stable/) to [create your own chemistry systems](Create-chemistry-scheme). ARCA currenty works with code produced with KPP 3.xx. However, you can use ARCAs Create chemistry scheme tool even without KPP, you will get the definition file for KPP, but you will not be able to take the final step of putting the new scheme to use in ARCA.
+
+Installing KPP is straightforward if you follow the instructions on their site. Installation on Windows can be done using Cygwin terminal or WSL.
+
 
 ### UManSysProp
 
 You can clone the UManSysProp repository [https://github.com/loftytopping/UManSysProp_public](https://github.com/loftytopping/UManSysProp_public) in your chosen location - it does not need to be in the ARCA directory. The [Create saturation vapour pressure file tool](https://github.com/pclusius/arca-box/wiki/Define-which-gases-contribute-to-SOA-formation) needs to know the location of the installation, and is defined in the tool manually upon first use.
+
 
 ## How to use ARCA box?
 
