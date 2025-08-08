@@ -2,7 +2,7 @@ In ARCA the gases, or vapours as they are called in this context, condense and e
 
 The Create vapour and elemental composition tool does all this for you.
 
-[Scheme of create vapors](images/CreateVaps.png)
+![Scheme of create vapors](images/CreateVaps.png)
 
 
 The "Vapours" and "Elements" file can contain compounds that are not used in the current chemistry, in that case they will just be ignored. Therefore it is completely ok to create a vapour file which contains all possible (known) vapours, even if you use a chemistry scheme that has only part of those compounds. Adding more vapours increases the computational burden of the model, as well as the size of output. For all practical purposes it is rarely useful to include vapours that have high Psat, if they will also not reach very high concentrations. A reasonably safe limit has been Psat<10-6 atm, this could vary in some special cases which you would know.
