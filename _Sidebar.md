@@ -17,4 +17,8 @@
 > * [Study the systems sensitivity to some variable(s)?](Study-the-systems-sensitivity-to-some-variable(s))
 > * [Switch chemistry scheme](Switch-chemistry-scheme)
 
+* User interface explained
+> * [INITFILE](https://github.com/pclusius/arca-box/wiki/INITFILE)
+
+
 * [Troubleshooting](Troubleshooting)
