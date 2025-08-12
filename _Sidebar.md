@@ -8,7 +8,7 @@
 * [Quick start video tutorial](https://github.com/pclusius/arca-box/wiki/Quick-start)
 
 * [Structure of the model](Structure-of-the-model)
-* Graphical User Interface (GUI)
+* [Graphical User Interface (GUI)](https://github.com/pclusius/arca-box/wiki/Graphical-User-Interface-(GUI))
 > * [INITFILE](https://github.com/pclusius/arca-box/wiki/INITFILE)
 > * [TAB > General options](https://github.com/pclusius/arca-box/wiki/General-options)
 > * [TAB > Time dependent input](https://github.com/pclusius/arca-box/wiki/Time-dependent-input)
