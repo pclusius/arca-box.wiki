@@ -17,7 +17,7 @@ Here you can open the files that define the sulfuric acid - ammonia and sulfuric
 You need to run the ACDC perl program which are found in the src/ACDC/<system> directories (requires perl in your system, usually already available in Linux):
 
 - For DMA, navigate to "src/ACDC/ACDC_module_2016_09_23" and (in terminal) type ./run_perl.sh
-- For Ammonia, navigate to "src/ACDC//ACDC_module_ions_2018_08_3" and (in terminal) type ./run_perl.sh
+- For Ammonia, navigate to "src/ACDC/ACDC_module_ions_2018_08_3" and (in terminal) type ./run_perl.sh
 -> recompile ARCA
 
 ### How do these files affect the formation of clusters?
@@ -29,15 +29,15 @@ By default, the thermochemistry and cluster set correspond to previously publish
 
 More information regarding these cluster systems:
 
-[https://aip.scitation.org/doi/10.1063/1.4819024]
+(https://aip.scitation.org/doi/10.1063/1.4819024)
 
-[https://www.nature.com/articles/nature12663]
+(https://www.nature.com/articles/nature12663)
 
-[https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015JD023908]
+(https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015JD023908)
 
-[https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017JD026501]
+(https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017JD026501)
 
-[https://pubs.acs.org/doi/10.1021/acs.jpclett.0c01045]
+(https://pubs.acs.org/doi/10.1021/acs.jpclett.0c01045)
 
 ### Parametric cluster formation
 
