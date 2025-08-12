@@ -5,6 +5,7 @@ Here LOG=LOGICAL, REA=REAL(dp), INT=INTEGER, CHR=CHARACTER
 
 
 List of Custom commands; can be set in Run ARCA -> Custom model options
+
     TYPE UNIT  NAME                       Options, (default), DESCRIPTION
     ----|-----|--------------------------|---------------------------------------
 
