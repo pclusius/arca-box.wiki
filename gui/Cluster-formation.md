@@ -29,15 +29,15 @@ By default, the thermochemistry and cluster set correspond to previously publish
 
 More information regarding these cluster systems:
 
-(https://aip.scitation.org/doi/10.1063/1.4819024)
+https://aip.scitation.org/doi/10.1063/1.4819024
 
-(https://www.nature.com/articles/nature12663)
+https://www.nature.com/articles/nature12663
 
-(https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015JD023908)
+https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015JD023908
 
-(https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017JD026501)
+https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017JD026501
 
-(https://pubs.acs.org/doi/10.1021/acs.jpclett.0c01045)
+https://pubs.acs.org/doi/10.1021/acs.jpclett.0c01045
 
 ### Parametric cluster formation
 
