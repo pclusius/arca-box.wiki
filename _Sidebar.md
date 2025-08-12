@@ -22,10 +22,10 @@
 > * [TAB > View output > Particle mass and concentration plots](https://github.com/pclusius/arca-box/wiki/Particle-mass-and-concentration-plots)
 > * [TAB > View output > Line Plots](https://github.com/pclusius/arca-box/wiki/Line-Plots)
 > * [TAB > View output > Surface plots](https://github.com/pclusius/arca-box/wiki/Surface-Plots)
-> * [TOOLBAR > File > Surface plots](https://github.com/pclusius/arca-box/wiki/Toolbar-File)
-> * [TOOLBAR > Tools > Surface plots](https://github.com/pclusius/arca-box/wiki/Toolbar-Tools)
-> * [TOOLBAR > Plot > Surface plots](https://github.com/pclusius/arca-box/wiki/Toolbar-Plot)
-> * [TOOLBAR > Help > Surface plots](https://github.com/pclusius/arca-box/wiki/Toolbar-Help)
+> * [TOOLBAR > File](https://github.com/pclusius/arca-box/wiki/Toolbar-File)
+> * [TOOLBAR > Tools](https://github.com/pclusius/arca-box/wiki/Toolbar-Tools)
+> * [TOOLBAR > Plot](https://github.com/pclusius/arca-box/wiki/Toolbar-Plot)
+> * [TOOLBAR > Help](https://github.com/pclusius/arca-box/wiki/Toolbar-Help)
 
 * How to...?
 > * [Create a simulation case](https://github.com/pclusius/arca-box/wiki/Create-a-simulation-case)
