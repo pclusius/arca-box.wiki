@@ -15,6 +15,7 @@
 > * [TAB > Chemistry](https://github.com/pclusius/arca-box/wiki/Chemistry)
 > * [TAB > Cluster formation](https://github.com/pclusius/arca-box/wiki/Cluster-formation)
 > * [TAB > Aerosol](https://github.com/pclusius/arca-box/wiki/Aerosol)
+> * [TAB > Losses](https://github.com/pclusius/arca-box/wiki/Losses)
 
 * How to...?
 > * [Create a simulation case](https://github.com/pclusius/arca-box/wiki/Create-a-simulation-case)
