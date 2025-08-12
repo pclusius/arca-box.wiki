@@ -18,6 +18,7 @@
 > * [TAB > Losses](https://github.com/pclusius/arca-box/wiki/Losses)
 > * [TAB > Run ARCA > Monitor](https://github.com/pclusius/arca-box/wiki/Run-ARCA)
 > * [TAB > Run ARCA > Custom options](https://github.com/pclusius/arca-box/wiki/Custom-options)
+> * [TAB > View output](https://github.com/pclusius/arca-box/wiki/View-output)
 
 * How to...?
 > * [Create a simulation case](https://github.com/pclusius/arca-box/wiki/Create-a-simulation-case)
