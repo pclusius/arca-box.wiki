@@ -16,7 +16,8 @@
 > * [TAB > Cluster formation](https://github.com/pclusius/arca-box/wiki/Cluster-formation)
 > * [TAB > Aerosol](https://github.com/pclusius/arca-box/wiki/Aerosol)
 > * [TAB > Losses](https://github.com/pclusius/arca-box/wiki/Losses)
-> * [TAB > Run ARCA > Monitor](https://github.com/pclusius/arca-box/wiki/Run-ARCA)
+> * Run ARCA
+  > * [TAB > Run ARCA > Monitor](https://github.com/pclusius/arca-box/wiki/Run-ARCA)
 > * [TAB > Run ARCA > Custom options](https://github.com/pclusius/arca-box/wiki/Custom-options)
 > * [TAB > View output](https://github.com/pclusius/arca-box/wiki/View-output)
 > * [TAB > View output > Particle mass and concentration plots](https://github.com/pclusius/arca-box/wiki/Particle-mass-and-concentration-plots)
