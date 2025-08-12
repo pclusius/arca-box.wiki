@@ -12,6 +12,7 @@
 > * [INITFILE](https://github.com/pclusius/arca-box/wiki/INITFILE)
 > * [TAB > General options](https://github.com/pclusius/arca-box/wiki/General-options)
 > * [TAB > Time dependent input](https://github.com/pclusius/arca-box/wiki/Time-dependent-input)
+> * [TAB > Chemistry](https://github.com/pclusius/arca-box/wiki/Chemistry)
 
 * How to...?
 > * [Create a simulation case](https://github.com/pclusius/arca-box/wiki/Create-a-simulation-case)
