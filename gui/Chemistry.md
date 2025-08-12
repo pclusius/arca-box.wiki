@@ -7,8 +7,11 @@ The photochemistry  is calculated from the actinic flux (short wave radiation), 
 The spectral file is typically just one line containing space-separated weights of the spectrum, in 5 nm intervals. The total integral of the spectrum in the range of the SW_RADIATION should be 1 (meaning that sum(si)×5 ~ 1). If time-dependent spectral data is available, this can be given in a format where each line is the spectrum in time t, (where time is in the 1st column,  expressed in same units as in the ENV and MCM files). The first row can be (and should be) a comment, starting with the "hash" symbol:
 
 `#0    280           285          290          295          ...  695`
+
 `0.0    1.418e-10    1.418e-10    5.557e-09    6.845e-07    ...  1.187e-03`
+
 `0.1    1.418e-09    1.418e-10    6.557e-09    7.845e-07    ...  1.146e-03`
+
 `0.2    1.418e-08    1.918e-10    7.557e-09    8.845e-07    ...  1.258e-03`
 
 Note that the file is always assumed to contain the values for 280-695 nm, leading to integral of 280-700 nm. Any exceeding columns are ignored. The comments are not used to parse the wavelength information, they are just for the modeller's benefit.
