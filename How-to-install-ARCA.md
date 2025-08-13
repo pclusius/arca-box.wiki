@@ -95,11 +95,24 @@ Installing KPP is straightforward if you follow the instructions on their site. 
 
 You can clone the UManSysProp repository [https://github.com/loftytopping/UManSysProp_public](https://github.com/loftytopping/UManSysProp_public) in your chosen location - it does not need to be in the ARCA directory. The [Create saturation vapour pressure file tool](https://github.com/pclusius/arca-box/wiki/Define-which-gases-contribute-to-SOA-formation) needs to know the location of the installation, and is defined in the tool manually upon first use.
 
+You need OpenBabel to run the tool, install it with
+
+    sudo apt install python-openbabel
+
+or
+
+    python3 -m pip install openbabel
+
+or
+
+    pipx install openbabel
+
+or whatever is the current method on your system.
 
 ### Installation troubleshooting
 
 If you get errors when installing the Python modules, try upgrading pip:
 
-python3 -m pip install --upgrade pip
+> python3 -m pip install --upgrade pip
 
 and then run the setup.py again.
