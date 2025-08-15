@@ -9,7 +9,7 @@ The most important distinction of *Date* or *Index* comes from the way the Solar
   * With Date, SZA is calculated based on the date, time of day and latitude.
   * With Index, SZA is always 0°, so the Sun (or more probably, the UV lamp) is shining directly from above.
 
-SZA affects the actinic flux calculation (see also Surface albedo).
+SZA affects the actinic flux calculation (see also [Surface albedo](Chemistry#surface-albedo)).
 
 ### Group name
 
@@ -50,7 +50,7 @@ The first (and only first) line can - and really should - be commented to make i
 
 ### Using wildcards in file names
 
-You can insert (parts of or all) of the *Date* or *Index* using wildcards, see here for detailed explanation. Wildcards are parsed from ENV input MCM Input, BG Particles and Losses file (later in tab *Losses*). The figure below shows an example of wildcards in use.
+You can insert (parts of or all) of the *Date* or *Index* using wildcards, [see here for detailed explanation](Create-batch-of-simulations#using-wildcards). Wildcards are parsed from ENV input MCM Input, BG Particles and Losses file (later in tab *Losses*). The figure below shows an example of wildcards in use.
 
 Since the Date is now 2018-04-11, the BG particles filename will be parsed as "dm180411.sum, as shown by the tooltip, which shows the parsed path.
 
