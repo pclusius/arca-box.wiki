@@ -42,7 +42,7 @@ Note that all variables could come from one file, in which case the same file pa
 
 ### BG Particles
 
-If the background concentrations are to be read from a measurement (or other) file, define the file here. The structure of the file is assumed to follow the SMEAR measurement station sumfile, described in more detail here. Essentially, the file contains the size distribution as dN/dLog(Dp).
+If the background concentrations are to be read from a measurement (or other) file, define the file here. The structure of the file is assumed to follow the SMEAR measurement station sumfile, described in [more detail here](File-structure-for-time-dependent-input). Essentially, the file contains the size distribution as dN/dLog(Dp).
 
 ### Commenting ENV and MCM Input files
 
