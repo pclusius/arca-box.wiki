@@ -10,7 +10,7 @@ Python 3 (originally tested on 3.8, but seems to work ok up to on 3.13).
 
 ### Windows
 
-Until recently, we recommended to install Cygwin to run ARCA, but as the Windows Subsystem for Linux has improved a lot, we suggest you take that route. If you don't have WSL working already, do thew following:
+Until recently, we recommended to install Cygwin to run ARCA, but as the Windows Subsystem for Linux has improved a lot, we suggest you take that route. If you don't have WSL working already, do the following:
 
 > wsl --update
 
