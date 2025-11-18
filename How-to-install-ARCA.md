@@ -8,11 +8,42 @@ Python 3 (originally tested on 3.8, but seems to work ok up to on 3.13).
 [Video tutorial on how to install on Linux Mint / Ubuntu](https://www.helsinki.fi/en/unitube/video/80d7a662-f60d-4cd1-b648-31dd0cbe9bd2)
 
 
-### Windows 10
+### Windows
 
-The shortest way to install the necessary packages is with Cygwin. [See this tutorial video](https://www2.helsinki.fi/en/unitube/video/7419bbe3-3fc8-493a-b076-7307d2e8191c).
-To use the graphical user interface, you need Python 3. We recommend to use the Cygwin & native Python on Windows
-instead of Windows Subsystem for Linux, unless you already have WSL working (in which case the Linux instructions should apply).
+Until recently, we recommended to install Cygwin to run ARCA, but as the Windows Subsystem for Linux has improved a lot, we suggest you take that route. If you don't have WSL working already, do thew following:
+
+> wsl --update
+
+Then
+
+> wsl --install -d Ubuntu
+
+You may have to restart your computer between these two commands. When you can find "Ubuntu" in the Windows menu, open that (a terminal pops up), then install all the required packages and libraries. Next, copypaste the following commands to install all the necessary packages on you WSL.
+
+> cd ~\
+> sudo apt-get --yes update \
+> sudo apt-get --yes install xdg-utils \
+> sudo apt-get --yes install desktop-file-utils \
+> sudo apt-get --yes install make \
+> sudo apt-get --yes install gfortran \
+> sudo apt --yes install zlib1g-dev \
+> sudo apt-get --yes install zip \
+> sudo apt-get --yes install g++ \
+> sudo apt-get --yes install hdf5-tools \
+> sudo apt-get --yes install libnetcdff-dev \
+> sudo apt-get --yes install libnetcdf-mpi-dev \
+> sudo apt-get --yes install netcdf-bin \
+> sudo apt-get --yes install python3-matplotlib \
+> sudo apt-get --yes install python3-pyqt5 \
+> sudo apt-get --yes install python3-pyqtgraph \
+> sudo apt-get --yes install python3-netcdf4 \
+> git clone --depth 1 https://github.com/pclusius/arca-box.git \
+> cd arca-box/install/ \
+> python3 setup.py \
+> cd .. \
+> sh run_arca.sh
+
+
 
 ### MacOS
 
