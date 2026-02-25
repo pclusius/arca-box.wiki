@@ -61,13 +61,13 @@ You can do this either by installing *xcode* (in the link above, the "Quickstart
 
 After you have installed MacPorts, start a new terminal, and install gcc and netcdf. Run these commands:
 
-> sudo port install gcc13
+> sudo port install gcc14
 
-> sudo port select --set gcc mp-gcc13
+> sudo port select --set gcc mp-gcc14
 
-> sudo port install netcdf +gcc13 +dap +netcdf4 +hdf4
+> sudo port install netcdf +gcc14 +netcdf4 +hdf4
 
-> sudo port install netcdf-fortran +gcc13
+> sudo port install netcdf-fortran +gcc14
 
 After this, you should be able to proceed to installing Python 3 (if necessary):
 
@@ -92,6 +92,8 @@ The necessary Python modules are:
 * pyqtgraph
 * netCDF4 (optional, but highly recommended)
 * matplotlib (also optional, but recommended)
+* requests
+* psutil
 
 The setup.py script tries to install these using command [python3] -m pip install \--user [module], where [python3]
 is the call for the user's Python 3.
