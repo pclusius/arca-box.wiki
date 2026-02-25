@@ -46,7 +46,7 @@ You may have to restart your computer between these two commands. When you can f
 
 
 ### MacOS
-
+### These instructions have been updated (from gcc9 to gcc13) tested on OSX Sequoia on February 25th 2026
 Most Macs resemble Linux and the same basic logic applies here. However the commands are a bit different, and especially with the Catalina one can expect to encounter problems getting the NetCDF to work. We will provide more instructions here when we manage to find a smooth procedure.
 
 First, see this page for orientation:
@@ -61,13 +61,13 @@ You can do this either by installing *xcode* (in the link above, the "Quickstart
 
 After you have installed MacPorts, start a new terminal, and install gcc and netcdf. Run these commands:
 
-> sudo port install gcc9
+> sudo port install gcc13
 
-> sudo port select --set gcc mp-gcc9
+> sudo port select --set gcc mp-gcc13
 
-> sudo port install netcdf +gcc9 +dap +netcdf4 +hdf4
+> sudo port install netcdf +gcc13 +dap +netcdf4 +hdf4 +hdf5
 
-> sudo port install netcdf-fortran +gcc9
+> sudo port install netcdf-fortran +gcc13
 
 After this, you should be able to proceed to installing Python 3 (if necessary):
 
