@@ -65,7 +65,7 @@ After you have installed MacPorts, start a new terminal, and install gcc and net
 
 > sudo port select --set gcc mp-gcc13
 
-> sudo port install netcdf +gcc13 +dap +netcdf4 +hdf4 +hdf5
+> sudo port install netcdf +gcc13 +dap +netcdf4 +hdf4
 
 > sudo port install netcdf-fortran +gcc13
 
