@@ -46,7 +46,7 @@ You may have to restart your computer between these two commands. When you can f
 
 
 ### MacOS
-### These instructions have been updated (from gcc9 to gcc13) tested on OSX Sequoia on February 25th 2026
+### These instructions have been updated (from gcc9 to gcc14) and tested on OSX Sequoia on February 25th 2026
 Most Macs resemble Linux and the same basic logic applies here. However the commands are a bit different, and especially with the Catalina one can expect to encounter problems getting the NetCDF to work. We will provide more instructions here when we manage to find a smooth procedure.
 
 First, see this page for orientation:
@@ -97,6 +97,10 @@ The necessary Python modules are:
 
 The setup.py script tries to install these using command [python3] -m pip install \--user [module], where [python3]
 is the call for the user's Python 3.
+
+To install all of the above:
+
+> [python3] -m pip install \--user numpy scipy pyqt5 pyqtgraph matplotlib requests psutil netCDF4
 
 
 NOTE: since (at least Linux) Python 3.12=> it seems that just calling pip to install packages user or systemwide is not anymore
